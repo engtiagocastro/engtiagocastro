@@ -1,7 +1,6 @@
 # Olá, eu sou o Tiago Castro 👋
 
 **Engenheiro Eletricista** (UNIFSA) e **Técnico em Eletrônica** (IFPI)
-Fundador da [TCASTROCNA](https://tcastrocna.com.br)
 
 Software · Hardware · IoT · Automação
 
